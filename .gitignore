@@ -1,0 +1,6 @@
+build/
+tools/
+*.cf
+*.ghw
+*.vcd
+__pycache__/
